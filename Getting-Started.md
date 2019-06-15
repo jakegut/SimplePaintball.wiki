@@ -1,3 +1,5 @@
+Simple Paintball implements Vault API's economy to reward team members at the end of around. Meaning you need to Vault API as a plugin and a compatible economy plugin.
+
 1. Ensure Simple Paintball is loaded correctly by doing `/pb help`
 2. Have a map (which can be on a separate world) where players can't get out
 3. Create an arena by doing `/pb create <title>` Ex: `/pb create Arena`
